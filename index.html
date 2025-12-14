@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Title-->
+    <title>Home Made Foods</title>
+    <!--Favorite Icon-->
+    <link rel="shortcut icon" href="./assets/images/icon.png" type="image/x-icon">
+    <!--Font-->
+    <link href="https://fonts.cdnfonts.com/css/co-headline" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+    <!--css Link-->
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awsome CND Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <section class="Menu componentSpacing" id="Menu">
+            <div class="MenuContainer screenSize">
+                <div class="MenuBody grid-2">
+                    <div class="MenuBlockone ">
+                        <div class="MenuBoxone dflex">
+                            <h1><i class="fa-solid fa-utensils"></i>MENU</h1>
+                        </div>
+                        <div class="MenuBoxtwo">
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Butter Chicken</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>320</p>
+                                </div>
+                                <button class="add-btn" data-name="Butter Chicken" data-price="320">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Paneer Tikka Masala</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>280</p>
+                                </div>
+                                <button class="add-btn" data-name="Paneer Tikka Masala" data-price="280">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Biryani</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>250</p>
+                                </div>
+                                <button class="add-btn" data-name="Biryani" data-price="250">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Dal Makhani</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>180</p>
+                                </div>
+                                <button class="add-btn" data-name="Dal Makhani" data-price="180">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Naan</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>40</p>
+                                </div>
+                                <button class="add-btn" data-name="Naan" data-price="40">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Roti</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>20</p>
+                                </div>
+                                <button class="add-btn" data-name="Roti" data-price="20">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Mixed Veg</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>160</p>
+                                </div>
+                                <button class="add-btn" data-name="Mixed Veg" data-price="160">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Tandoori Chicken</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>380</p>
+                                </div>
+                                <button class="add-btn" data-name="Tandoori Chicken" data-price="380">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Masala Dosa</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>120</p>
+                                </div>
+                                <button class="add-btn" data-name="Masala Dosa" data-price="120">Add+</button>
+                            </div>
+                            <div class="order">
+                                <div class="name">
+                                    <h2>Gulab Jamun</h2>
+                                    <p><i class="fa-solid fa-indian-rupee-sign"></i>80</p>
+                                </div>
+                                <button>Add+</button><button class="add-btn" data-name="Gulab Jamun" data-price="80">Add+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="MenuBlocktwo">
+                        <div class="MenuBoxthree">
+                            <h1><i class="fa-solid fa-cart-shopping"></i>Your Order</h1>
+                        </div>
+                        <div class="cart-items"></div>
+                        <div class="bill-summary">
+                            <h3>Total: ₹ <span id="grandTotal">0</span></h3>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
